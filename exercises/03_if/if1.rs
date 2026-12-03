@@ -4,10 +4,16 @@ fn bigger(a: i32, b: i32) -> i32 {
     // Do not use:
     // - another function call
     // - additional variables
+    if a >= b {
+        a // wtf this syntax???
+    } else {
+        b
+    }
 }
 
 fn main() {
     // You can optionally experiment here.
+    print!("{}", bigger(245, 9));
 }
 
 // Don't mind this for now :)
